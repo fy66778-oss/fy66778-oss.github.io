@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Contractor Tycoon mobil oyununun gizlilik politikası — Türkçe, İngilizce, Almanca.">
+<meta name="robots" content="index, follow">
+<title>Contractor Tycoon Gizlilik Politikası</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  /* Tek kolon belge: üstte künye şeridi, altında numaralı maddeler.
+     Numaralar gerçek madde sırası olduğu için yapısal. */
+  :root {
+    --ink: #10202c;
+    --ink-soft: #4a5e6c;
+    --paper: #f6f7f8;
+    --card: #ffffff;
+    --rule: #d9dfe4;
+    --accent: #143b55;
+    --accent-soft: #e7eef3;
+    --font-body: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #e6edf2;
+      --ink-soft: #9aabb7;
+      --paper: #0d161d;
+      --card: #141f28;
+      --rule: #26353f;
+      --accent: #7fb6d9;
+      --accent-soft: #192a36;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ink: #e6edf2;
+    --ink-soft: #9aabb7;
+    --paper: #0d161d;
+    --card: #141f28;
+    --rule: #26353f;
+    --accent: #7fb6d9;
+    --accent-soft: #192a36;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    margin: 0;
+  }
+  .wrap {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding-inline: 20px;
+    padding-block: 40px 72px;
+  }
+
+  /* ---- Künye ---- */
+  .masthead { display: flex; flex-direction: column; gap: 14px; }
+  .kicker {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  h1 {
+    font-size: clamp(26px, 6vw, 36px);
+    line-height: 1.15;
+    font-weight: 600;
+    letter-spacing: -.02em;
+    margin: 0;
+    text-wrap: balance;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 22px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--ink-soft);
+    padding-block: 14px;
+    border-block: 1px solid var(--rule);
+  }
+  .meta b { font-weight: 500; color: var(--ink); }
+
+  /* ---- Dil seçici ---- */
+  .langs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 22px; }
+  .langs button {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    background: transparent;
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    padding: 7px 13px;
+    cursor: pointer;
+  }
+  .langs button[aria-selected="true"] {
+    color: var(--card);
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+  .langs button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* ---- Özet kutusu ---- */
+  .summary {
+    margin-top: 30px;
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    padding: 18px 20px;
+  }
+  .summary p { margin: 0; }
+  .summary p + p { margin-top: 10px; }
+
+  /* ---- Maddeler ---- */
+  section.clause { margin-top: 38px; }
+  section.clause > h2 {
+    display: flex;
+    gap: 12px;
+    align-items: baseline;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -.01em;
+    margin: 0 0 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule);
+    text-wrap: balance;
+  }
+  section.clause > h2 .no {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--accent);
+    flex: 0 0 auto;
+    padding-top: 3px;
+  }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  li::marker { color: var(--accent); }
+  strong { font-weight: 600; }
+  a { color: var(--accent); }
+  code, .mono { font-family: var(--font-mono); font-size: .92em; }
+
+  .mail {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 14px;
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    padding: 6px 11px;
+    user-select: all;
+  }
+
+  footer {
+    margin-top: 52px;
+    padding-top: 18px;
+    border-top: 1px solid var(--rule);
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: var(--ink-soft);
+  }
+</style>
+<style>
+  :root { color-scheme: light; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  img { max-width: 100%; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker" data-i18n="kicker">Contractor Tycoon · BF Digital</div>
+    <h1 data-i18n="h1">Gizlilik Politikası</h1>
+    <div class="meta">
+      <span><b data-i18n="m1">Yürürlük</b> 22 Ekim 2026</span>
+      <span><b data-i18n="m2">Paket</b> <span class="mono">com.bfdigital.contractortycoon</span></span>
+    </div>
+  </header>
+
+  <div class="langs" role="tablist" aria-label="Dil">
+    <button type="button" id="lang-tr" role="tab" aria-selected="true" data-lang="tr">Türkçe</button>
+    <button type="button" id="lang-en" role="tab" aria-selected="false" data-lang="en">English</button>
+    <button type="button" id="lang-de" role="tab" aria-selected="false" data-lang="de">Deutsch</button>
+  </div>
+
+  <!-- ============ TÜRKÇE ============ -->
+  <main id="doc-tr" data-doc="tr">
+    <div class="summary">
+      <p><strong>Kısaca:</strong> Contractor Tycoon oynamak için hesap açmanızı istemez. Geliştiricinin size ait hiçbir veriye erişimi yoktur ve kendine ait bir sunucusu yoktur. Oyun kaydınız cihazınızda şifreli olarak durur.</p>
+      <p>Google Play Oyun Hizmetleri'ne girmeyi <em>siz</em> seçerseniz, yalnızca skor tablosu ve bulut yedek için Google'ın hizmetleri kullanılır. Girmezseniz oyun eksiksiz çalışır.</p>
+    </div>
+
+    <section class="clause">
+      <h2><span class="no">01</span> Bu politika kimi kapsıyor</h2>
+      <p>Bu metin, BF Digital tarafından geliştirilen <strong>Contractor Tycoon</strong> adlı Android oyununu ve yalnızca onu kapsar. Oyunun paket adı <span class="mono">com.bfdigital.contractortycoon</span>.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">02</span> Cihazınızda tutulan oyun kaydı</h2>
+      <p>Şirketinizin adı, kasası, binaları, depo stoğu, yatırımları, itibarı ve tüm ilerlemesi cihazınızın uygulamaya ayrılmış alanında <strong>şifrelenerek</strong> saklanır. Bu kayıt hiçbir koşulda geliştiriciye gönderilmez ve geliştirici tarafından okunamaz.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">03</span> Google Play Oyun Hizmetleri (isteğe bağlı)</h2>
+      <p>Oyun açılışta Google Play Oyun Hizmetleri'ne giriş yapmanızı önerir. Kabul ederseniz:</p>
+      <ul>
+        <li>Oyuncu kimliğiniz ve Play Oyun profilinizdeki görünen adınız, <strong>Şirketler Zirvesi</strong> adlı skor tablosunda sıralamanızı gösterebilmek için Google tarafından işlenir.</li>
+        <li>Oyun kaydınız, Google Drive'ın <em>yalnızca bu oyunun</em> erişebildiği uygulama klasörüne yedeklenir. Telefon değiştirdiğinizde kaldığınız yerden devam etmenizi sağlayan şey budur. Drive'ınızın geri kalanına oyunun erişimi yoktur.</li>
+      </ul>
+      <p>Giriş yapmazsanız ya da daha sonra çıkarsanız oyunun tamamı oynanabilir; sadece skor tablosu ve bulut yedek devre dışı kalır. Bu işlemler Google'ın gizlilik politikasına tabidir: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">04</span> İstenen izinler ve nedenleri</h2>
+      <ul>
+        <li><strong>İnternet</strong> — oyun içi görsellerin indirilmesi ve Play Oyun Hizmetleri bağlantısı için. Oyun internet olmadan da oynanabilir.</li>
+        <li><strong>Titreşim</strong> — dokunsal geri bildirim için. Oyun içi Ayarlar'dan kapatılabilir.</li>
+        <li><strong>Bildirimler</strong> — inşaat tamamlandı, vergi dönemi açıldı gibi hatırlatmalar için. Android 13 ve üzerinde izni siz verirsiniz, reddetmeniz oyunu etkilemez.</li>
+      </ul>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">05</span> Toplanmayanlar</h2>
+      <p>Oyun aşağıdakileri toplamaz, saklamaz ve hiçbir yere iletmez:</p>
+      <ul>
+        <li>Adınız, e-postanız, telefon numaranız, adresiniz</li>
+        <li>Konumunuz</li>
+        <li>Rehberiniz, fotoğraflarınız, dosyalarınız, kameranız veya mikrofonunuz</li>
+        <li>Geliştiriciye ait analitik, kullanım takibi veya çökme raporlama servisi yoktur</li>
+        <li>Ödeme bilgisi — oyunda uygulama içi satın alma yoktur</li>
+      </ul>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">06</span> Reklamlar</h2>
+      <p>Oyunda <strong>Unity LevelPlay</strong> (ironSource) üzerinden <em>ödüllü reklam</em> gösterilir. Ödüllü reklam, yalnızca siz bir butona bastığınızda açılır: izlersiniz, karşılığında oyun içi bir bonus kazanırsınız. Reklamı izlememeyi seçerseniz sadece o bonusu kaçırırsınız, oyunun geri kalanı etkilenmez. Oyunda açılışta veya arada zorla çıkan reklam yoktur.</p>
+      <p>Reklamları Unity LevelPlay ve bağlı olduğu reklam ağları sunar. Bu kapsamda uygun reklamı seçmek ve ölçmek için <strong>cihazınızın reklam kimliği</strong>, IP adresinizden türetilen yaklaşık konumunuz ve cihaz bilgileri (model, işletim sistemi sürümü, dil) işlenir. Bu veriler geliştiriciye iletilmez; geliştirici yalnızca toplam gösterim sayısı gibi kişi bağımsız istatistikleri görür.</p>
+      <p>Reklam kişiselleştirmesini kapatmak veya reklam kimliğinizi sıfırlamak için: Android Ayarlar → Google → Tüm hizmetler → Reklamlar. Unity'nin veriyi nasıl işlediği: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">unity.com/legal/privacy-policy</a></p>
+      <p><strong>Uygulama içi satın alma yoktur.</strong> Oyun tamamen ücretsizdir ve hiçbir ödeme bilgisi istenmez.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">07</span> Çocukların gizliliği</h2>
+      <p>Oyun 13 yaşın altındaki çocuklara yönelik değildir ve bilerek onlardan veri toplamaz. Çocuğunuzun veri paylaştığını düşünüyorsanız aşağıdaki adresten yazın, ilgili kaydı siliriz.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">08</span> Verilerinizi silmek</h2>
+      <ul>
+        <li><strong>Cihazdaki kayıt:</strong> Android Ayarlar → Uygulamalar → Contractor Tycoon → Depolama → Verileri temizle. Oyunu kaldırmak da yeterlidir.</li>
+        <li><strong>Bulut yedek ve skor tablosu kaydı:</strong> <a href="https://play.google.com/games" target="_blank" rel="noopener">play.google.com/games</a> adresinden Play Oyun profilinizdeki oyun verilerini silebilirsiniz.</li>
+      </ul>
+      <p>Ek bir talebiniz olursa yazın; en geç 30 gün içinde dönüş yapılır.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">09</span> Güvenlik</h2>
+      <p>Cihazdaki oyun kaydı şifrelenerek saklanır. Google ile iletişim Google'ın kendi şifreli bağlantıları üzerinden gerçekleşir. Geliştiricinin kendine ait bir sunucusu veya veritabanı bulunmadığı için, toplanıp bir yerde biriken oyuncu verisi de yoktur.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">10</span> İletişim</h2>
+      <p>Sorularınız, talepleriniz ve hata bildirimleri için:</p>
+      <p><span class="mail">fy66778@gmail.com</span></p>
+    </section>
+  </main>
+
+  <!-- ============ ENGLISH ============ -->
+  <main id="doc-en" data-doc="en" hidden>
+    <div class="summary">
+      <p><strong>In short:</strong> Contractor Tycoon does not ask you to create an account. The developer has no access to any data about you and runs no server of their own. Your save file stays encrypted on your device.</p>
+      <p>If <em>you</em> choose to sign in to Google Play Games Services, Google's services are used for the leaderboard and the cloud backup only. If you don't sign in, the game works in full.</p>
+    </div>
+
+    <section class="clause">
+      <h2><span class="no">01</span> What this policy covers</h2>
+      <p>This policy covers the Android game <strong>Contractor Tycoon</strong> by BF Digital, and nothing else. Its package name is <span class="mono">com.bfdigital.contractortycoon</span>.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">02</span> The save file on your device</h2>
+      <p>Your company name, cash, buildings, warehouse stock, investments, reputation and all progress are stored <strong>encrypted</strong> in the app's private storage on your device. This save is never sent to the developer and cannot be read by the developer.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">03</span> Google Play Games Services (optional)</h2>
+      <p>On launch the game offers to sign you in to Google Play Games Services. If you accept:</p>
+      <ul>
+        <li>Your player ID and the display name on your Play Games profile are processed by Google so your position can be shown on the leaderboard called <strong>Şirketler Zirvesi</strong> (Summit of Companies).</li>
+        <li>Your save is backed up to the Google Drive app folder that <em>only this game</em> can reach. That is what lets you continue on a new phone. The game has no access to the rest of your Drive.</li>
+      </ul>
+      <p>If you decline, or sign out later, the whole game remains playable; only the leaderboard and cloud backup are disabled. These operations are governed by Google's privacy policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">04</span> Permissions and why they are asked</h2>
+      <ul>
+        <li><strong>Internet</strong> — to download in-game images and to reach Play Games Services. The game is playable offline.</li>
+        <li><strong>Vibration</strong> — for haptic feedback. Can be turned off in the game's settings.</li>
+        <li><strong>Notifications</strong> — for reminders such as a finished build or an open tax period. On Android 13 and above you grant this yourself, and declining does not affect the game.</li>
+      </ul>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">05</span> What is not collected</h2>
+      <p>The game does not collect, store or transmit:</p>
+      <ul>
+        <li>Your name, email address, phone number or postal address</li>
+        <li>Your location</li>
+        <li>Your contacts, photos, files, camera or microphone</li>
+        <li>Analytics, usage tracking or crash reporting belonging to the developer</li>
+        <li>Payment information — there are no in-app purchases</li>
+      </ul>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">06</span> Ads</h2>
+      <p>The game shows <em>rewarded ads</em> through <strong>Unity LevelPlay</strong> (ironSource). A rewarded ad opens only when you tap a button yourself: you watch it and receive an in-game bonus in return. If you choose not to watch, you simply miss that bonus and nothing else changes. There are no ads at launch and no ads that interrupt play.</p>
+      <p>The ads are served by Unity LevelPlay and the ad networks it works with. For this, your <strong>device advertising ID</strong>, an approximate location derived from your IP address and basic device information (model, OS version, language) are processed to select and measure the ad. None of this reaches the developer, who sees only aggregate figures such as the total number of impressions.</p>
+      <p>To turn off ad personalisation or reset your advertising ID: Android Settings → Google → All services → Ads. How Unity processes data: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">unity.com/legal/privacy-policy</a></p>
+      <p><strong>There are no in-app purchases.</strong> The game is entirely free and never asks for payment details.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">07</span> Children's privacy</h2>
+      <p>The game is not directed at children under 13 and does not knowingly collect data from them. If you believe your child has shared data, write to the address below and the record will be deleted.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">08</span> Deleting your data</h2>
+      <ul>
+        <li><strong>The save on your device:</strong> Android Settings → Apps → Contractor Tycoon → Storage → Clear data. Uninstalling also removes it.</li>
+        <li><strong>Cloud backup and leaderboard entry:</strong> delete the game's data from your Play Games profile at <a href="https://play.google.com/games" target="_blank" rel="noopener">play.google.com/games</a>.</li>
+      </ul>
+      <p>For anything else, write to us; you will get a reply within 30 days.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">09</span> Security</h2>
+      <p>The save on your device is stored encrypted. Communication with Google runs over Google's own encrypted connections. Because the developer operates no server or database, there is no pool of collected player data anywhere.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">10</span> Contact</h2>
+      <p>For questions, requests and bug reports:</p>
+      <p><span class="mail">fy66778@gmail.com</span></p>
+    </section>
+  </main>
+
+  <!-- ============ DEUTSCH ============ -->
+  <main id="doc-de" data-doc="de" hidden>
+    <div class="summary">
+      <p><strong>Kurz gefasst:</strong> Contractor Tycoon verlangt kein Benutzerkonto. Der Entwickler hat keinen Zugriff auf Daten über dich und betreibt keinen eigenen Server. Dein Spielstand bleibt verschlüsselt auf deinem Gerät.</p>
+      <p>Wenn <em>du</em> dich bei Google Play Games Services anmeldest, werden Googles Dienste ausschließlich für Rangliste und Cloud-Sicherung genutzt. Ohne Anmeldung ist das Spiel vollständig spielbar.</p>
+    </div>
+
+    <section class="clause">
+      <h2><span class="no">01</span> Geltungsbereich</h2>
+      <p>Diese Erklärung gilt für das Android-Spiel <strong>Contractor Tycoon</strong> von BF Digital und für nichts anderes. Der Paketname lautet <span class="mono">com.bfdigital.contractortycoon</span>.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">02</span> Der Spielstand auf deinem Gerät</h2>
+      <p>Firmenname, Kassenstand, Gebäude, Lagerbestand, Anlagen, Ansehen und der gesamte Fortschritt werden <strong>verschlüsselt</strong> im privaten App-Speicher deines Geräts abgelegt. Dieser Spielstand wird nie an den Entwickler gesendet und kann von ihm nicht gelesen werden.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">03</span> Google Play Games Services (optional)</h2>
+      <p>Beim Start bietet das Spiel die Anmeldung bei Google Play Games Services an. Wenn du zustimmst:</p>
+      <ul>
+        <li>Deine Spieler-ID und der Anzeigename deines Play-Games-Profils werden von Google verarbeitet, damit deine Platzierung in der Rangliste <strong>Şirketler Zirvesi</strong> angezeigt werden kann.</li>
+        <li>Dein Spielstand wird in dem Google-Drive-Ordner gesichert, auf den <em>nur dieses Spiel</em> zugreifen kann. Damit kannst du auf einem neuen Telefon weiterspielen. Auf den übrigen Inhalt deines Drive hat das Spiel keinen Zugriff.</li>
+      </ul>
+      <p>Lehnst du ab oder meldest du dich später ab, bleibt das Spiel vollständig spielbar; nur Rangliste und Cloud-Sicherung sind deaktiviert. Für diese Vorgänge gilt Googles Datenschutzerklärung: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">04</span> Berechtigungen und ihr Zweck</h2>
+      <ul>
+        <li><strong>Internet</strong> — zum Laden von Spielgrafiken und für die Verbindung zu Play Games Services. Das Spiel läuft auch offline.</li>
+        <li><strong>Vibration</strong> — für haptisches Feedback. In den Spieleinstellungen abschaltbar.</li>
+        <li><strong>Benachrichtigungen</strong> — für Hinweise wie fertige Bauten oder eine offene Steuerperiode. Ab Android 13 erteilst du die Berechtigung selbst; eine Ablehnung beeinträchtigt das Spiel nicht.</li>
+      </ul>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">05</span> Was nicht erhoben wird</h2>
+      <p>Das Spiel erhebt, speichert und übermittelt nicht:</p>
+      <ul>
+        <li>Name, E-Mail-Adresse, Telefonnummer, Postadresse</li>
+        <li>Standort</li>
+        <li>Kontakte, Fotos, Dateien, Kamera oder Mikrofon</li>
+        <li>Analyse-, Tracking- oder Crash-Reporting-Dienste des Entwicklers</li>
+        <li>Zahlungsdaten — es gibt keine In-App-Käufe</li>
+      </ul>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">06</span> Werbung</h2>
+      <p>Das Spiel zeigt <em>belohnte Werbung</em> über <strong>Unity LevelPlay</strong> (ironSource). Eine belohnte Anzeige öffnet sich nur, wenn du selbst eine Schaltfläche antippst: Du siehst sie und erhältst dafür einen Bonus im Spiel. Verzichtest du darauf, entgeht dir nur dieser Bonus. Es gibt keine Werbung beim Start und keine, die das Spiel unterbricht.</p>
+      <p>Die Anzeigen liefern Unity LevelPlay und die angebundenen Werbenetzwerke. Dafür werden deine <strong>Werbe-ID</strong>, ein aus deiner IP-Adresse abgeleiteter ungefährer Standort und grundlegende Geräteinformationen (Modell, Betriebssystemversion, Sprache) verarbeitet, um die Anzeige auszuwählen und zu messen. Diese Daten erreichen den Entwickler nicht; er sieht nur aggregierte Zahlen wie die Gesamtzahl der Einblendungen.</p>
+      <p>Werbepersonalisierung abschalten oder Werbe-ID zurücksetzen: Android-Einstellungen → Google → Alle Dienste → Werbung. Wie Unity Daten verarbeitet: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">unity.com/legal/privacy-policy</a></p>
+      <p><strong>Es gibt keine In-App-Käufe.</strong> Das Spiel ist vollständig kostenlos und fragt nie nach Zahlungsdaten.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">07</span> Datenschutz für Kinder</h2>
+      <p>Das Spiel richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich keine Daten von ihnen. Falls dein Kind Daten geteilt hat, schreib an die untenstehende Adresse; der Eintrag wird gelöscht.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">08</span> Daten löschen</h2>
+      <ul>
+        <li><strong>Spielstand auf dem Gerät:</strong> Android-Einstellungen → Apps → Contractor Tycoon → Speicher → Daten löschen. Eine Deinstallation genügt ebenfalls.</li>
+        <li><strong>Cloud-Sicherung und Ranglisteneintrag:</strong> lösche die Spieldaten in deinem Play-Games-Profil unter <a href="https://play.google.com/games" target="_blank" rel="noopener">play.google.com/games</a>.</li>
+      </ul>
+      <p>Für alles Weitere schreib uns; eine Antwort erfolgt innerhalb von 30 Tagen.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">09</span> Sicherheit</h2>
+      <p>Der Spielstand auf dem Gerät wird verschlüsselt gespeichert. Die Kommunikation mit Google läuft über Googles eigene verschlüsselte Verbindungen. Da der Entwickler keinen Server und keine Datenbank betreibt, existiert auch keine gesammelte Spielerdatenbank.</p>
+    </section>
+
+    <section class="clause">
+      <h2><span class="no">10</span> Kontakt</h2>
+      <p>Für Fragen, Anliegen und Fehlermeldungen:</p>
+      <p><span class="mail">fy66778@gmail.com</span></p>
+    </section>
+  </main>
+
+  <footer>
+    Contractor Tycoon · BF Digital · <span data-i18n="foot">Yürürlük tarihi 22 Ekim 2026</span><br>
+    <a href="contractor-tycoon.html" style="color:inherit">Contractor Tycoon</a> · <a href="index.html" style="color:inherit">fy66778-oss.github.io</a>
+  </footer>
+</div>
+
+<script>
+  var STR = {
+    tr: { kicker: "Contractor Tycoon · BF Digital", h1: "Gizlilik Politikası", m1: "Yürürlük", m2: "Paket", foot: "Yürürlük tarihi 22 Ekim 2026" },
+    en: { kicker: "Contractor Tycoon · BF Digital", h1: "Privacy Policy", m1: "Effective", m2: "Package", foot: "Effective 22 October 2026" },
+    de: { kicker: "Contractor Tycoon · BF Digital", h1: "Datenschutzerklärung", m1: "Gültig ab", m2: "Paket", foot: "Gültig ab 22. Oktober 2026" }
+  };
+  var DATE = { tr: "22 Ekim 2026", en: "22 October 2026", de: "22. Oktober 2026" };
+
+  function setLang(code) {
+    if (!STR[code]) code = "tr";
+    document.querySelectorAll("[data-doc]").forEach(function (el) {
+      el.hidden = el.getAttribute("data-doc") !== code;
+    });
+    document.querySelectorAll(".langs button").forEach(function (b) {
+      b.setAttribute("aria-selected", String(b.getAttribute("data-lang") === code));
+    });
+    var s = STR[code];
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      var k = el.getAttribute("data-i18n");
+      if (s[k]) el.textContent = s[k];
+    });
+    var m = document.querySelector(".meta span b[data-i18n='m1']");
+    if (m && m.parentNode) m.parentNode.lastChild.nodeValue = " " + DATE[code];
+    document.documentElement.setAttribute("lang", code);
+    try { localStorage.setItem("ct-privacy-lang", code); } catch (e) {}
+  }
+
+  document.querySelectorAll(".langs button").forEach(function (b) {
+    b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
+  });
+
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem("ct-privacy-lang"); } catch (e) {}
+    var hash = (location.hash || "").replace("#", "");
+    setLang(STR[hash] ? hash : (STR[saved] ? saved : "tr"));
+  })();
+</script>
+</body>
+</html>

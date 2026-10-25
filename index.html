@@ -46,16 +46,36 @@ blockquote{border-left:3px solid var(--gold);margin:1.4em 0;padding:.2em 0 .2em 
 table{width:100%;border-collapse:collapse;margin:1.2em 0;font-size:16px;}
 th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;}
 th{background:var(--surface2);color:var(--gold-b);}
+.kicker{color:var(--gold);font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:6px;}
+a.card.app{display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--text);margin:6px 0;padding:16px 18px;transition:border-color .15s,transform .15s;}
+a.card.app:hover{border-color:var(--gold);transform:translateY(-2px);}
+a.card.app small{color:var(--dim);font-size:14px;}
+.appicon{width:56px;height:56px;border-radius:14px;flex:none;border:1px solid var(--line);}
+.appicon.akis{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#C9A227,#7a5f10);color:#0A0A0C;font-weight:800;font-size:18px;}
 </style>
 </head>
 <body>
 <header><div class="bar">
   <a class="brand" href="index.html">BF <span>AKIŞ</span></a>
-  <nav><a href="index.html" class="on">Ana Sayfa</a><a href="rehber.html">Kullanım Rehberi</a><a href="blog.html">Yazılar</a><a href="hakkinda.html">Hakkında</a><a href="iletisim.html">İletişim</a></nav>
+  <nav><a href="index.html" class="on">Ana Sayfa</a><a href="rehber.html">Kullanım Rehberi</a><a href="blog.html">Yazılar</a><a href="hakkinda.html">Hakkında</a><a href="contractor-tycoon.html">Contractor Tycoon</a><a href="iletisim.html">İletişim</a></nav>
 </div></header>
 <main>
 
-<h1>Günü planla, odaklan, bitir.</h1>
+<section aria-label="Uygulamalarımız" style="margin:0 0 30px;">
+<div class="kicker">Uygulamalarımız</div>
+<div class="grid">
+  <a class="card app" href="#bf-akis">
+    <span class="appicon akis">BF</span>
+    <span><b>BF Akış</b><br><small>Günlük planlayıcı, alarm ve odak</small></span>
+  </a>
+  <a class="card app" href="contractor-tycoon.html">
+    <img class="appicon" src="contractor-tycoon-icon.jpg" alt="" width="56" height="56">
+    <span><b>Contractor Tycoon</b><br><small>Müteahhit ve inşaat tycoon oyunu</small></span>
+  </a>
+</div>
+</section>
+
+<h1 id="bf-akis">Günü planla, odaklan, bitir.</h1>
 <p class="lead">BF Akış; görevlerini saat saat planladığın, alarmla hatırlatıldığın ve
 tamamladıkça ilerlemeni gördüğün bir günlük planlayıcı. Tamamen çevrimdışı çalışır —
 verilerin cihazından çıkmaz.</p>
@@ -142,6 +162,8 @@ gösterir; sıradaki görev vurgulanır, tamamladıkça üstteki ilerleme çubu�
     <a href="hakkinda.html">Hakkında</a>
     <a href="iletisim.html">İletişim</a>
     <a href="privacy.html">Gizlilik Politikası</a>
+    <a href="contractor-tycoon.html">Contractor Tycoon</a>
+    <a href="contractor-tycoon-gizlilik.html">Contractor Tycoon Gizlilik</a>
   </div>
   <div>© 2026 BF Akış</div>
 </div></footer>
