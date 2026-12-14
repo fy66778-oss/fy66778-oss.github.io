@@ -3,8 +3,7 @@ OWNERDOMAIN=fy66778-oss.github.io
 # LevelPlay / ironSource (BF Akis + Contractor Tycoon)
 ironsrc.com, 680837, DIRECT
 
-# Google AdMob (eski)
-google.com, pub-3839620878292672, DIRECT, f08c47fec0942fa0
+# Google AdMob
 google.com, pub-6566698773458013, DIRECT, f08c47fec0942fa0
 
 # Liftoff Monetize (Vungle)
